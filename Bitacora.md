@@ -7,4 +7,5 @@
 * Creación del repostorio en github
 * Creación de la bitacora en github wiki
 * Elección del nombre de proyecto y logo
+* Elección de Discord como medio de comunicación
 * Inicio del plan de proyecto
