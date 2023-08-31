@@ -26,7 +26,7 @@
   > https://riunet.upv.es/handle/10251/153090
 * Dudas
   * ¿Hardware? 
-  * ¿Qué es blockchain?
+  * ¿Qué es blockchain? ¿Cómo es la busqueda de un producto?
   * ¿Que es una cadena de suministro? ¿Cómo es una cadena de suministro?
     * ¿Que beneficios trae al metodo tradicional de seguimiento de la cadena de suministro?
     * ¿Cómo aseguramos la seguridad?
