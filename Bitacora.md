@@ -36,3 +36,30 @@
   * ¿Escalabilidad?
   * Visibilidad de datos: ¿Quién los puede ver? ¿Cómo los puede ver? ¿Seguridad?
   * Cada agente participante de la cadena de suministro: ¿Posee un dispositivo de entrada de datos? ¿Es un nodo? ¿De qué depende? En caso que los agentes no tengan nodos ¿La solución se da con servidores?
+
+# 4 de Septiembre de 2023
+
+## Conceptos básicos
+A continuación, se realizan breves definiciones de los principales conceptos básicos del proyecto.
+
+### Cadena de Suministro
+> Una cadena de suministro es un sistema que abarca todas las actividades, personas, entidades, recursos y tecnología involucrados en la creación y entrega de un producto o servicio, desde el proveedor inicial hasta el cliente final. Esto incluye la adquisición de materias primas, la producción, el almacenamiento y la distribución.
+
+### Blockchain
+> Blockchain es una tecnología de registro distribuido que permite la creación de registros inmutables y transparentes de transacciones. En lugar de tener una sola autoridad central que controle la información, los datos se almacenan en una cadena de bloques descentralizada que se comparte entre múltiples participantes de la red.
+
+## Ejemplo de objetivos
+
+* **Mejorar la trazabilidad:** Hacer que los productos sean completamente rastreables a lo largo de la cadena de suministro para garantizar la autenticidad y la calidad.
+
+* **Reducir fraudes:** Identificar y reducir la posibilidad de fraudes o productos falsificados en la cadena de suministro.
+
+* **Mejorar la eficiencia:** Optimizar la gestión de inventario y la logística para reducir costos y tiempo de entrega.
+
+* **Aumentar la transparencia:** Hacer que la información de la cadena de suministro esté disponible de forma transparente para todas las partes involucradas.
+
+* **Cumplimiento normativo:** Garantizar que la cadena de suministro cumpla con regulaciones y estándares específicos de la industria.
+
+* **Reducción de errores humanos:** Minimizar los errores humanos en la gestión de la cadena de suministro mediante la automatización y la verificación en la cadena de bloques.
+
+
