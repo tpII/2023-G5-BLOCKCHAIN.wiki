@@ -62,4 +62,12 @@ A continuación, se realizan breves definiciones de los principales conceptos b�
 
 * **Reducción de errores humanos:** Minimizar los errores humanos en la gestión de la cadena de suministro mediante la automatización y la verificación en la cadena de bloques.
 
+# 6 de Septiembre de 2023
 
+* Se finaliza el informe de plan de proyecto; Se avanza en la creación de la presentación.
+* Se visualizo el siguiente video que explica los conceptos de Hyperledger Fabric: https://www.youtube.com/watch?v=rwKPXHUlmks
+* Se descarta el uso de Raspberry Pi 3 como nodo de la blockchain (al menos en las plataformas Hyperledger).
+* Se descarta el uso de una placa Arduino para la comunicación de los datos con el servidor (gasto innecesario).
+* Se discutio las posibles implementaciones de la blockchain, teniendo en cuenta que se pondera usar las tecnologias Fabric, Sawtooth o directamente una implementación desde cero.
+* Se plantea utilizar docker para representar cada nodo de la blockchain.
+* Se discutio utilizar un servidor cloud, físico o local para la realización del proyecto.
