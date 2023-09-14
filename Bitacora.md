@@ -71,3 +71,17 @@ A continuación, se realizan breves definiciones de los principales conceptos b�
 * Se discutio las posibles implementaciones de la blockchain, teniendo en cuenta que se pondera usar las tecnologias Fabric, Sawtooth o directamente una implementación desde cero.
 * Se plantea utilizar docker para representar cada nodo de la blockchain.
 * Se discutio utilizar un servidor cloud, físico o local para la realización del proyecto.
+
+# 14 de Septiembre de 2023
+
+* Se decide realizar una implementación de cero de la blockchain.
+* Se utilizará una metodología de trabajo adaptada a las necesidades.
+  * Se dividen los temas de trabajo en ramas, cada rama tendrá una wiki dedicada
+  * Se divide el grupo en 2 subgrupos:
+    * Subgrupo A: Joaquín Stella y Juan Ercoli 
+      * Horarios fijos: Martes 17HS y Viernes 17HS
+    * Subgrupo B: Brian Llamocca y Joaquín Matto
+      * Horarios fijos: Viernes 17HS y Sabado 17HS
+    * Horario fijo para el grupo: Viernes 17HS
+
+    
