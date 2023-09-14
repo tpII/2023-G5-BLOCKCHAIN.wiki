@@ -7,9 +7,9 @@
 - Flask
 - Falta elegir DB
 
-## REQUERIMIENTOS FUNCIONALES
+## Requerimientos funcionales
 * Poder visualizar la blockchain  
 * Para cada producto poder visualizar su recorrido en cada etapa la cadena de suministro (con sus datos relevantes)
 
-## REQUERIMIENTOS NO FUNCIONALES
+## Requerimientos no funcionales
 * Vista estilo dashboard
