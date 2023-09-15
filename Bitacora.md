@@ -83,5 +83,7 @@ A continuación, se realizan breves definiciones de los principales conceptos b�
     * Subgrupo B: Brian Llamocca y Joaquín Matto
       * Horarios fijos: Viernes 17HS y Sabado 17HS
     * Horario fijo para el grupo: Viernes 17HS
+* Se trabajó con python y flask para aprender a armar una plataforma web 
+  * https://www.youtube.com/watch?v=TK6DlBl63aI&t
 
     
