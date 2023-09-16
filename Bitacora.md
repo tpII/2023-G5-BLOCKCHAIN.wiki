@@ -86,4 +86,7 @@ A continuación, se realizan breves definiciones de los principales conceptos b�
 * Se trabajó con python y flask para aprender a armar una plataforma web 
   * https://www.youtube.com/watch?v=TK6DlBl63aI&t
 
-    
+# 15 de Septiembre de 2023
+* Integración de Ngrok a la plataforma web para obtener una URL pública
+* Lectura de documentación previa del proyecto
+
