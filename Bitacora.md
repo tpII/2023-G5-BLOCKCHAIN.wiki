@@ -87,6 +87,10 @@ A continuación, se realizan breves definiciones de los principales conceptos b�
   * https://www.youtube.com/watch?v=TK6DlBl63aI&t
 
 # 15 de Septiembre de 2023
-* Integración de Ngrok a la plataforma web para obtener una URL pública
+* Integración de Ngrok a la plataforma web desde vs code para obtener una URL pública
+Tutorial:
+- https://www.geeksforgeeks.org/how-to-run-python-flask-app-online-using-ngrok/
+- https://ngrok.com/blog-post/integrating-vscode-and-ngrok
+
 * Lectura de documentación previa del proyecto
 
