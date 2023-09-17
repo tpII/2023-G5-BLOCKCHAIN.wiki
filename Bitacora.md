@@ -98,5 +98,5 @@ A continuación, se realizan breves definiciones de los principales conceptos b�
 ![imagen](https://github.com/tpII/2023-G5-BLOCKCHAIN/assets/47442578/60f34bea-5def-422d-9681-a3bb84396cbe) 
   * Se prueba el escaner RFID-RC522
   * No se encontraba información sobre el pinout, se utilizo el siguiente programa para ver los pines de comunicación PSI
-  * https://randomnerdtutorials.com/esp32-spi-communication-arduino/#:~:text=In%20summary%2C%20the%20ESP32%20has,pin%20assignment%20in%20the%20code
+    * https://randomnerdtutorials.com/esp32-spi-communication-arduino/#:~:text=In%20summary%2C%20the%20ESP32%20has,pin%20assignment%20in%20the%20code
   
