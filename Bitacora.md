@@ -96,14 +96,14 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 
 # 17 de Septiembre de 2023
 <img align="right" width="300" src="https://github.com/tpII/2023-G5-BLOCKCHAIN/assets/47442578/60f34bea-5def-422d-9681-a3bb84396cbe"> 
- 
 
 * Pruebas sobre placa ESP32
   * Se prueba el escaner RFID-RC522
     * No se encontraba información sobre el pinout, se utilizo el siguiente programa para ver los pines de comunicación PSI
       * https://randomnerdtutorials.com/esp32-spi-communication-arduino/#:~:text=In%20summary%2C%20the%20ESP32%20has,pin%20assignment%20in%20the%20code
 
-<img align="right" width="700" src="https://github.com/tpII/2023-G5-BLOCKCHAIN/assets/47442578/485c7c2c-626b-4ee1-8ec8-bd50afe3968e"> 
+
+<img align="right" width="300" src="https://github.com/tpII/2023-G5-BLOCKCHAIN/assets/47442578/485c7c2c-626b-4ee1-8ec8-bd50afe3968e"> 
 
 
 
