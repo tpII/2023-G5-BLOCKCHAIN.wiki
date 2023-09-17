@@ -96,7 +96,7 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 
 # 17 de Septiembre de 2023
 <img align="right" width="300" src="https://github.com/tpII/2023-G5-BLOCKCHAIN/assets/47442578/60f34bea-5def-422d-9681-a3bb84396cbe"> 
-<img align="center" width="700" src="https://github.com/tpII/2023-G5-BLOCKCHAIN/assets/47442578/485c7c2c-626b-4ee1-8ec8-bd50afe3968e"> 
+<img align="center" width="600" src="https://github.com/tpII/2023-G5-BLOCKCHAIN/assets/47442578/485c7c2c-626b-4ee1-8ec8-bd50afe3968e"> 
 
 ---
 
