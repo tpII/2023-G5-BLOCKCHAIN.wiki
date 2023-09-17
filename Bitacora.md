@@ -101,10 +101,12 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 ---
 
 * Pruebas sobre placa ESP32
-  * Se prueba el escaner RFID-RC522
+  * Se prueba el escaner RFID-RC522 de Juan
     * No se encontraba información sobre el pinout, se utilizo el siguiente programa para ver los pines de comunicación PSI
       * https://bit.ly/SPI-comunicacion
-
+     * No funcionó, se revisará en la semana con el módulo provisto por la cátedra 
+  * Lograda la comunicación entre 2 hosts (siendo uno el esp32) 
+    * Una hora para resolver el problema: https://stackoverflow.com/questions/49389535/problems-with-flask-and-bad-request
 
 
   
