@@ -103,7 +103,7 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 * Pruebas sobre placa ESP32
   * Se prueba el escaner RFID-RC522
     * No se encontraba información sobre el pinout, se utilizo el siguiente programa para ver los pines de comunicación PSI
-      * https://randomnerdtutorials.com/esp32-spi-communication-arduino/#:~:text=In%20summary%2C%20the%20ESP32%20has,pin%20assignment%20in%20the%20code
+      * https://bit.ly/SPI-comunicacion
 
 
 
