@@ -110,7 +110,8 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
     * Objetivo pendiente: establecer la comunicación via internet
 
 # 18 de septiembre de 2023
-* Pruebas sobre placa Wemos D1 R1 (placa de desarrollo para ESP8266) del escáner RFID-RC522 proporcionado por la cátedra
+* Se recibió la placa Wemos D1 R2 (placa de desarrollo para ESP8266). Datasheet: https://www.handsontec.com/dataspecs/module/WeMos%20D1%20WiFi.pdf
+* Pruebas sobre placa Wemos D1 R2 del escáner RFID-RC522 proporcionado por la cátedra
   * Se desarrolló un programa para lectura de código RFID/NFC: https://codeshare.io/pq37M6 
   * Se realizó una prueba utilizando distintas tarjetas NFC (exitosa): https://youtu.be/dn4zwQ7NQm8 
 * Se comenzó a investigar el uso de FL0 (https://www.fl0.com/) como plataforma para el despliegue de aplicaciones en la nube
