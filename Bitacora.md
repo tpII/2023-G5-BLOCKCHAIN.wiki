@@ -116,6 +116,7 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 * Pruebas sobre placa Wemos D1 R2 del escáner RFID-RC522 proporcionado por la cátedra
   * Se desarrolló un programa para lectura de código RFID/NFC: https://codeshare.io/pq37M6 
   * Se realizó una prueba utilizando distintas tarjetas NFC (exitosa): https://youtu.be/dn4zwQ7NQm8 
+  * Probable causa de fallos en las pruebas anteriores: alimentación del sensor RC522. (solución: https://stackoverflow.com/questions/35754757/rfid-rc522-not-reading-different-card-accept-those-card-which-is-comes-along-wit)
 * Se comenzó a investigar el uso de FL0 (https://www.fl0.com/) como plataforma para el despliegue de aplicaciones en la nube
 
   
