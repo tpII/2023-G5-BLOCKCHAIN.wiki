@@ -101,7 +101,7 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 ---
 
 * Pruebas sobre placa ESP32
-  * Se prueba el escaner RFID-RC522 de Juan
+  * Se prueba el escáner RFID-RC522 de Juan
     * No se encontraba información sobre el pinout, se utilizo el siguiente programa para ver los pines de comunicación PSI
       * https://bit.ly/SPI-comunicacion
      * No funcionó, se revisará en la semana con el módulo provisto por la cátedra 
@@ -109,5 +109,10 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
     * Una hora para resolver el problema: https://stackoverflow.com/questions/49389535/problems-with-flask-and-bad-request
     * Objetivo pendiente: establecer la comunicación via internet
 
+# 18 de septiembre de 2023
+* Pruebas sobre placa Wemos D1 R1 (placa de desarrollo para ESP8266) del escáner RFID-RC522 proporcionado por la cátedra
+  * Se desarrolló un programa para lectura de código RFID/NFC: https://codeshare.io/pq37M6 
+  * Se realizó una prueba utilizando distintas tarjetas NFC (exitosa): https://youtu.be/dn4zwQ7NQm8 
+* Se comenzó a investigar el uso de FL0 (https://www.fl0.com/) como plataforma para el despliegue de aplicaciones en la nube
 
   
