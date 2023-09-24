@@ -119,4 +119,11 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
   * Probable causa de fallos en las pruebas anteriores: alimentación del sensor RC522. (solución: https://stackoverflow.com/questions/35754757/rfid-rc522-not-reading-different-card-accept-those-card-which-is-comes-along-wit)
 * Se comenzó a investigar el uso de FL0 (https://www.fl0.com/) como plataforma para el despliegue de aplicaciones en la nube
 
+# 23 de septiembre de 2023
+
+* Se realizó una videollamada grupal para ponernos al tanto:
+  * Se va a tomar en cuenta hyperledger fabric para la implementación de la blockchain
+    * Se testeo un ejemplo de network simple con docker donde se puedieron conectar peers de dos organizaciones distintas y crear un canal para ellos
+  * Se comienza la planificación del informe avance con la división de tareas
+  * Se decide utilizar la computadora de Brian para montar la implementación de blockchain debido a los recursos necesarios
   
