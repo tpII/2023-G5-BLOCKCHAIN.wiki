@@ -127,3 +127,8 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
   * Se comienza la planificación del informe avance con la división de tareas
   * Se decide utilizar la computadora de Brian para montar la implementación de blockchain debido a los recursos necesarios
   
+# 27 de septiembre de 2023
+
+* Comienza la implementación de la aplicación web
+  * se trabajó con los enrutamientos
+  * se trabajó en la documentación de la app web
