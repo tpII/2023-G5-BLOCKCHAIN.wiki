@@ -129,6 +129,16 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
   
 # 27 de septiembre de 2023
 
-* Comienza la implementación de la aplicación web
-  * se trabajó con los enrutamientos
-  * se trabajó en la documentación de la app web
+* Comienza la implementación de la aplicación web con Flask
+  * Se trabajó con los enrutamientos
+  * Se trabajó en la documentación de la app web
+
+# 29 de Septiembre de 2023
+
+* Se implementa sistema de autenticación de usuarios básico
+  * Base de datos PostgreSQL
+* Comienzo del informe de avance 1
+
+# 2 de Octubre de 2023
+
+* Se trabaja para vincular la esp8266 con la aplicación web
