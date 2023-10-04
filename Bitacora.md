@@ -141,4 +141,8 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 
 # 2 de Octubre de 2023
 
-* Se trabaja para vincular la esp8266 con la aplicación web
+* Se trabaja para vincular al esp8266 con la aplicación web
+
+# 4 de Octubre de 2023
+
+* Se vincula al esp8266 con la aplicación web (protocolo MQTT)
