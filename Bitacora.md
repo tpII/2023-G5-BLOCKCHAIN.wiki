@@ -146,3 +146,8 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 # 4 de Octubre de 2023
 
 * Se vincula al esp8266 con la aplicación web (protocolo MQTT)
+
+# 7 de Octubre de 2023
+
+* Se entrega el informe de avance 1
+* Se trabajó con ejemplos de hyperledger fabric
