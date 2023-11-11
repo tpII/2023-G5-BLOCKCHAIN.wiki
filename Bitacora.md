@@ -151,3 +151,8 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 
 * Se entrega el informe de avance 1
 * Se trabajó con ejemplos de hyperledger fabric
+* Se comenzó con el informe de avance 2
+
+# 7 de octubre al 9 de noviembre
+
+* Se realizó una investigación y documentación exhaustiva del funcionamiento de hyperledger fabric
