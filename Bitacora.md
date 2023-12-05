@@ -156,3 +156,8 @@ e trabajo en ramas, cada rama tendrá una wiki dedicada
 # 7 de octubre al 9 de noviembre
 
 * Se realizó una investigación y documentación exhaustiva del funcionamiento de hyperledger fabric
+
+# 4 de diciembre de 2023
+
+* Se realizó una revisión general del funcionamiento de la plataforma SSCS con los distintos roles de usuario
+* Se realizó la última revisión y entrega del informe final del proyecto
